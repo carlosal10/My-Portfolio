@@ -46,7 +46,21 @@ The enquiry panel builds a WhatsApp draft from optional service, location, and r
 
 ## Content and launch checklist
 
-- Add real installation photographs and case studies when available: need, personal role, collaborators' contribution, solution, testing, and handover. Remove credentials, sensitive layouts, and identifying client information before publishing.
+### Installation photographs
+
+The Work section includes 31 photographs in six galleries, ahead of supporting software projects. Gallery text and source-to-output filenames live in `src/installation-data.json`; the viewer is in `src/InstallationGallery.tsx`, with styles in `src/installations.css`.
+
+To prepare replacement or additional photographs, update the JSON and run:
+
+```sh
+npm run prepare:installations -- D:/P_Photos
+```
+
+This writes 1600-pixel maximum WebP copies and 720-pixel maximum thumbnails to `public/installations/`, preserving aspect ratios and leaving the source photographs unchanged. Exported copies omit EXIF metadata. Commit these generated files alongside the JSON and code: the build copies them into the deployed website, so hosting does not need access to the original D: drive. Only thumbnails load in the card grid; full-size copies load when a gallery is opened.
+
+`A_I1.jpg` is intentionally excluded because its router sticker contains readable account/contact information. Do not publish that original without reviewing the label. Galleries are collections by work type, not claims that all photographs belong to one completed client project. Captions distinguish preparation, work in progress, and mounted equipment. No client names, locations, test results, or completion claims have been inferred. No videos have been added; approved YouTube links can follow later.
+
+- Add detailed installation case studies when supplied: need, personal role, collaborators' contribution, solution, testing, and handover. Review client permission and remove credentials, sensitive layouts, and identifying client information before publishing new media.
 - Add qualifications, CV, and testimonials only when verified and approved. Do not invent clients, results, permanent staff, certifications, prices, warranties, or response-time promises.
 - Review wording against actual delivery arrangements and confirm the public phone/email before launch.
 - Run `npm run build` then `npm test`; inspect the generated screenshots and local preview.

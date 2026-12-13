@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import InstallationGallery from "./InstallationGallery";
 import {
   ArrowUpRight,
   ArrowDown,
@@ -455,22 +456,23 @@ export default function App() {
           <div className="section-heading">
             <div>
               <p className="eyebrow">
-                <span className="section-num">03 /</span> SUPPORTING TECHNICAL WORK
+                <span className="section-num">03 /</span> INSTALLATION EXPERIENCE
               </p>
               <h2>
-                Beyond the installation.
+                Hands-on work.
                 <br />
-                <span className="muted">Software & connected systems.</span>
+                <span className="muted">From site to system.</span>
               </h2>
             </div>
             <p>
-              A selection of software and automation projects<br className="desktop-break" /> that complement my installation work.
+              Real photographs of equipment, installations, and work in progress across my engineering services.
             </p>
           </div>
+          <InstallationGallery />
+          <h3 className="software-heading">Software & connected systems.</h3>
           <p className="work-note">
             These are software and automation projects, not client installation
-            case studies. Installation photographs and case studies are not
-            published here yet.
+            case studies. They complement my hands-on installation work.
           </p>
           <div className="filter-row" role="group" aria-label="Filter projects">
             {["All projects", "Development", "Engineering"].map((value) => (

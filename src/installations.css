@@ -1,0 +1,31 @@
+.installation-section .filter-row { flex-wrap: wrap; }
+.installation-section .filter { min-height: 44px; }
+.installation-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.installation-card { display: flex; flex-direction: column; padding: 0; text-align: left; color: var(--ink); background: transparent; border: 1px solid var(--line); cursor: pointer; overflow: hidden; }
+.installation-cover { position: relative; width: 100%; flex-shrink: 0; aspect-ratio: 16 / 11; overflow: hidden; background: #deded4; }
+.installation-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.installation-card:hover .installation-cover img { transform: scale(1.035); }
+.installation-cover > span { position: absolute; bottom: 12px; left: 12px; background: var(--paper); padding: 6px 10px; font-size: 11px; }
+.installation-copy { padding: 24px; }
+.installation-copy .eyebrow { color: var(--orange); font-size: 10px; margin: 0 0 12px; }
+.installation-copy h3 { display: flex; justify-content: space-between; gap: 14px; font-size: 20px; line-height: 1.3; margin: 0 0 12px; }
+.installation-copy h3 svg { flex-shrink: 0; }
+.installation-copy > p:not(.eyebrow) { font-size: 13px; line-height: 1.7; color: var(--muted); margin: 0; }
+.installation-view { display: flex; align-items: center; gap: 12px; font-size: 12px; margin-top: 22px; }
+.installation-note { font-size: 12px; line-height: 1.8; color: var(--muted); margin: 24px 0 0; }
+.software-heading { border-top: 1px solid var(--line); padding-top: 48px; margin-top: 56px; font-size: 28px; }
+.installation-dialog h2 { font-size: clamp(25px, 4vw, 36px); line-height: 1.2; }
+.installation-detail { color: var(--muted); font-size: 14px; line-height: 1.8; margin: 18px 0 24px; }
+.installation-photo { margin: 0; }
+.installation-photo > img { display: block; width: 100%; height: 45dvh; min-height: 220px; max-height: 480px; object-fit: contain; background: #20221e; }
+.installation-photo figcaption { font-size: 13px; line-height: 1.7; margin-top: 14px; }
+.installation-photo figcaption span { display: block; color: var(--orange); font-size: 11px; font-weight: 600; margin-bottom: 4px; }
+.installation-dialog .gallery-controls button { width: 44px; height: 44px; }
+.installation-thumbnails { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px; }
+.installation-thumbnails button { flex: 0 0 66px; height: 54px; padding: 2px; border: 2px solid transparent; background: transparent; cursor: pointer; }
+.installation-thumbnails button[aria-pressed="true"] { border-color: var(--orange); }
+.installation-thumbnails img { width: 100%; height: 100%; object-fit: cover; }
+.installation-enquiry { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--orange); font-size: 13px; margin-top: 16px; }
+@media (max-width: 1050px) { .installation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .installation-grid { grid-template-columns: 1fr; } .installation-copy { padding: 22px; } .installation-photo > img { height: 36dvh; } }
+@media (prefers-reduced-motion: reduce) { .installation-cover img { transition: none; } }

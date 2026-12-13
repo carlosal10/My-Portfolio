@@ -1,0 +1,99 @@
+[
+  {
+    "id": "networking-telecoms",
+    "title": "Wi-Fi & telecom installations",
+    "category": "Networking",
+    "description": "Outdoor connectivity equipment, network devices, and cabinet connections.",
+    "detail": "Examples from my networking and telecommunications work. These photographs show outdoor equipment mounting, a network cabinet, and network hardware during installation.",
+    "service": "Networking & telecoms",
+    "tags": ["Wireless connectivity", "Network devices", "Telecoms"],
+    "photos": [
+      { "source": "A_I2.jpg", "file": "outdoor-connectivity", "caption": "Outdoor connectivity unit secured to a pole with mounting brackets.", "stage": "Equipment mounting" },
+      { "source": "I25.jpg", "file": "network-cabinet", "caption": "Network switch and cabling inside a wall-mounted cabinet.", "stage": "Cabinet connections" },
+      { "source": "I27.jpg", "file": "network-device", "caption": "MikroTik network device being handled during installation work.", "stage": "Equipment preparation" }
+    ]
+  },
+  {
+    "id": "security-cameras",
+    "title": "Security camera installation",
+    "category": "Security",
+    "description": "Ceiling-mounted cameras and positioning at the installation site.",
+    "detail": "Photographs from my security camera installation work, showing mounted camera hardware. Each view focuses on the physical installation.",
+    "service": "CCTV & access control",
+    "tags": ["CCTV", "Camera mounting", "Indoor security"],
+    "photos": [
+      { "source": "C_2.jpg", "file": "corner-camera", "caption": "Turret-style security camera mounted at a ceiling corner above a doorway.", "stage": "Mounted equipment", "position": "50% 47%" },
+      { "source": "C_I1.jpg", "file": "ceiling-dome-camera", "caption": "Dome security camera mounted on the ceiling, with the original site photo annotation.", "stage": "Mounted equipment" }
+    ]
+  },
+  {
+    "id": "structured-cabling",
+    "title": "Data points & structured cabling",
+    "category": "Networking",
+    "description": "Data outlet fitting, cable identification, routing, and patch-panel terminations.",
+    "detail": "A selection of structured cabling work, from fitting data outlets to routing and terminating cable runs. The photographs include installation stages before surrounding finishes and cabinet work are complete.",
+    "service": "Networking & telecoms",
+    "tags": ["Data points", "Cable routing", "Patch panels"],
+    "photos": [
+      { "source": "I17.jpg", "file": "patch-panel-terminations", "caption": "Purple cable runs terminated at the rear of a patch panel.", "stage": "Cable termination" },
+      { "source": "I_DP1.jpg", "file": "floor-data-outlet", "caption": "Dual data outlet being fitted into a floor box during installation.", "stage": "Work in progress" },
+      { "source": "I7.jpg", "file": "wall-data-outlet", "caption": "Wall data outlet being positioned while wall finishes are still in progress.", "stage": "Work in progress" },
+      { "source": "I8.jpg", "file": "trunking-data-outlet", "caption": "Dual data outlet fitted to wall trunking, with the original site progress annotation.", "stage": "Outlet fitting" },
+      { "source": "I13.jpg", "file": "identified-cable-runs", "caption": "Individually labelled cable runs arranged inside a wiring enclosure.", "stage": "Cable identification" },
+      { "source": "I23.jpg", "file": "routed-cable-bundles", "caption": "Purple cable bundles routed through trunking and conduit entries.", "stage": "Cable routing" },
+      { "source": "I4.jpg", "file": "termination-detail", "caption": "Close view of cable pairs at patch-panel termination blocks.", "stage": "Cable termination" },
+      { "source": "I5.jpg", "file": "termination-row", "caption": "Rear patch-panel view showing cable entry and termination rows.", "stage": "Cable termination" },
+      { "source": "I3.jpg", "file": "rack-termination-work", "caption": "Patch-panel termination work in progress inside a rack, before cleanup and handover.", "stage": "Work in progress" }
+    ]
+  },
+  {
+    "id": "cabinet-management",
+    "title": "Cabinet assembly & management",
+    "category": "Networking",
+    "description": "From cabinet assembly to patching and organised cable runs.",
+    "detail": "Examples of cabinet assembly, cable routing, and patching from my hands-on work. These views show several stages of installation, including assembly and connections inside the cabinet.",
+    "service": "Networking & telecoms",
+    "tags": ["Cabinet assembly", "Cable management", "Network patching"],
+    "photos": [
+      { "source": "I20.jpg", "file": "patched-cabinet", "caption": "Wall-mounted cabinet with patch leads routed through horizontal cable managers.", "stage": "Cabinet patching" },
+      { "source": "I24.jpg", "file": "cabinet-assembly", "caption": "Technician assembling a network cabinet frame at the installation site.", "stage": "Cabinet assembly" },
+      { "source": "I15.jpg", "file": "cabinet-fitout", "caption": "Patch panels and cable managers being fitted into a wall-mounted cabinet.", "stage": "Work in progress" },
+      { "source": "I16.jpg", "file": "internal-cable-routing", "caption": "Internal cable runs and a rack power strip during cabinet fit-out.", "stage": "Work in progress" },
+      { "source": "I18.jpg", "file": "panel-before-mounting", "caption": "Terminated patch panel positioned in front of a cabinet during fitting.", "stage": "Work in progress" },
+      { "source": "I19.jpg", "file": "patch-lead-routing", "caption": "Patch leads being routed between patch panels and cable managers.", "stage": "Cabinet patching" },
+      { "source": "I21.jpg", "file": "cabinet-site-work", "caption": "Technician working on cabling beside a wall-mounted cabinet.", "stage": "On-site installation" },
+      { "source": "I22.jpg", "file": "cabinet-site-work-alternate", "caption": "Another view of cabinet and cable work at the installation site.", "stage": "On-site installation" },
+      { "source": "I26.jpg", "file": "cabinet-cable-handling", "caption": "Technician handling cable runs inside a network cabinet.", "stage": "Cable management" }
+    ]
+  },
+  {
+    "id": "access-control",
+    "title": "Access control & controller wiring",
+    "category": "Security",
+    "description": "Readers, exit buttons, locking hardware, and control-panel connections.",
+    "detail": "My access-control work covers hardware installation and controller configuration. This selection shows equipment preparation, door-mounted readers and exit buttons, locking hardware, and controller wiring during installation.",
+    "service": "CCTV & access control",
+    "tags": ["Access control", "Door locks", "Controller wiring"],
+    "photos": [
+      { "source": "I12.jpg", "file": "access-hardware-preparation", "caption": "Access readers, exit buttons, and locking hardware laid out before fitting.", "stage": "Equipment preparation" },
+      { "source": "I9.jpg", "file": "door-reader", "caption": "Access-control keypad and reader mounted beside a glass door.", "stage": "Mounted equipment" },
+      { "source": "I10.jpg", "file": "exit-button", "caption": "Door-release push button mounted on a door frame.", "stage": "Mounted equipment" },
+      { "source": "I11.jpg", "file": "reader-alternate", "caption": "Another view of a door-frame access reader during the site fit-out.", "stage": "Mounted equipment" },
+      { "source": "I6.jpg", "file": "locking-hardware", "caption": "Electrically operated locking hardware prepared for access-control installation.", "stage": "Equipment preparation" },
+      { "source": "I14.jpg", "file": "controller-wiring", "caption": "Technician arranging wiring inside an access-control controller enclosure.", "stage": "Controller wiring" }
+    ]
+  },
+  {
+    "id": "solar-power",
+    "title": "Solar & power systems",
+    "category": "Solar",
+    "description": "Panel preparation and power changeover equipment from installation work.",
+    "detail": "Photographs from my solar and power work, showing a panel before mounting and installed changeover equipment. The panel photograph documents preparation rather than a completed rooftop array.",
+    "service": "Solar installations",
+    "tags": ["Solar panels", "Power systems", "Changeover equipment"],
+    "photos": [
+      { "source": "I2.jpg", "file": "solar-panel-preparation", "caption": "Solar panel unpacked and positioned before mounting.", "stage": "Equipment preparation" },
+      { "source": "I1.jpg", "file": "power-changeover", "caption": "Changeover switch and circuit-breaker enclosure mounted on a wall.", "stage": "Mounted equipment" }
+    ]
+  }
+]
